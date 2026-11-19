@@ -27,3 +27,5 @@
 !/agents/student_agent.py
 
 !/game_rules.txt
+
+!/train_eval_genetic.py
