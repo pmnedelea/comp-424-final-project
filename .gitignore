@@ -27,6 +27,7 @@
 !/agents/student_agent.py
 !/agents/alphabeta_agent.py
 !/agents/mcts_agent.py
+!/agents/student_agent_old.py
 
 !/game_rules.txt
 
