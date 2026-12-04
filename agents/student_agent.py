@@ -100,7 +100,7 @@ def evaluate(board, reserves, player, sq_weights):
 class StudentAgent(Agent):
     def __init__(self):
         super().__init__()
-        self.name = "GeneticAgent"
+        self.name = "StudentAgent"
         self.best_moves = {}
         self.sq_weights = None
 
