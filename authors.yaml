@@ -1,10 +1,10 @@
-- name: "Paul Matei Nedelea"
-  mcgill_id: "261234561"
-  email: "paul.nedelea@mail.mcgill.ca"
-
 - name: "Andrey Ambartsumov"
   mcgill_id: "261224152"
   email: "andrey.ambartsumov@mail.mcgill.ca"
+
+- name: "Paul Matei Nedelea"
+  mcgill_id: "261234561"
+  email: "paul.nedelea@mail.mcgill.ca"
 
 - name: "Seyed Arshan Aslani"
   mcgill_id: "261241623"
